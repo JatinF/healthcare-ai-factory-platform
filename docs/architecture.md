@@ -2,26 +2,7 @@
 
 The platform is one vertical slice over synthetic data, plus the controls around it. Each box below has code, a manifest, or a test in this repository. Boxes that need a GPU stay specified and unmeasured.
 
-```mermaid
-flowchart LR
-  dicom[Synthetic DICOM<br/>SYN- study id]
-  deid[De-identification gate]
-  monai[MONAI preprocess<br/>1x64x64]
-  detect[phantom-detector]
-  api[Authenticated API]
-  audit[Audit JSONL]
-  rag[Extractive RAG]
-  approve[Approver gate]
-  obs[Metrics and cost page]
-  report[Acceptance report]
-
-  dicom --> deid --> monai --> detect --> api
-  api --> audit
-  api --> rag
-  api --> approve
-  api --> obs
-  api --> report
-```
+![Healthcare AI factory slice: synthetic DICOM, de-identification, MONAI preprocess and phantom detector into the authenticated API, with audit, RAG, approver gate, metrics and acceptance report, and the GPU serving pieces not yet started.](diagrams/sketch-architecture.svg)
 
 ## Imaging path
 
