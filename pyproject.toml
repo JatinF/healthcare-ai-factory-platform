@@ -10,6 +10,7 @@ dependencies = [
   "numpy",
   "pydicom",
   "monai",
+  "torch<2.15",  # MONAI 1.6 uses torch.jit.interface, which newer releases removed
   "fastapi",
   "uvicorn",
   "httpx",
