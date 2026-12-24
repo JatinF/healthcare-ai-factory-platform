@@ -2,7 +2,6 @@
 <title>Healthcare AI factory: the executable imaging slice</title>
 <rect x="0" y="0" width="1400" height="817" rx="14" fill="#fffdf8"/>
 <path d="M39.0,99.1 Q699.9,96.7 1360.7,99.7 M38.7,99.0 Q699.6,96.6 1360.5,99.1 M1359.2,97.7 Q1359.5,163.6 1360.3,229.4 M1359.8,99.3 Q1360.0,164.3 1359.0,229.2 M1360.2,225.8 Q699.5,224.7 38.8,225.3 M1360.3,225.2 Q699.4,226.5 38.6,224.2 M39.6,228.0 Q40.7,162.9 39.9,97.8 M40.4,227.3 Q41.5,162.8 40.2,98.3" fill="none" stroke="#2f9e44" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 7" opacity="0.9"/>
-<text x="54.0" y="120.0" font-size="17" text-anchor="start" dominant-baseline="central" fill="#2f9e44" font-weight="600">Imaging path (runs on CPU here)</text>
 <polygon points="58.9,139.2 350.9,138.5 348.7,208.1 56.6,207.1" fill="#ffffff"/>
 <path d="M58.4,140.2 Q205.5,141.0 352.5,139.6 M58.1,140.2 Q204.8,143.1 351.6,140.7 M348.0,138.5 Q348.1,174.7 349.3,210.9 M348.5,137.9 Q349.0,173.3 349.4,208.7 M348.7,207.7 Q202.7,207.8 56.7,206.6 M350.5,206.2 Q204.0,204.4 57.4,207.2 M57.5,210.2 Q58.4,173.8 57.7,137.4 M57.2,209.7 Q57.3,172.8 57.4,136.0" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <text x="203.5" y="162.2" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">Synthetic DICOM</text>
@@ -32,7 +31,6 @@
 <text x="700.0" y="317.4" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">Authenticated API</text>
 <text x="700.0" y="341.9" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">FastAPI · bearer · tenant quota</text>
 <path d="M38.6,431.9 Q700.7,431.8 1362.8,432.0 M39.0,431.6 Q701.5,430.0 1363.9,431.2 M1359.0,430.8 Q1359.0,502.9 1359.6,575.0 M1360.1,432.4 Q1358.9,504.3 1360.3,576.1 M1362.6,573.2 Q700.9,576.5 39.2,574.3 M1362.3,574.9 Q700.6,572.8 39.0,574.5 M40.0,575.3 Q40.6,503.1 40.7,430.9 M40.9,575.0 Q39.0,502.3 40.4,429.6" fill="none" stroke="#1c6dd0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 7" opacity="0.9"/>
-<text x="54.0" y="452.2" font-size="17" text-anchor="start" dominant-baseline="central" fill="#1c6dd0" font-weight="600">Around the API</text>
 <polygon points="56.5,471.7 281.2,473.6 283.0,556.5 58.5,556.7" fill="#fdf0c4"/>
 <path d="M56.7,472.8 Q169.8,473.4 282.8,472.3 M55.1,472.8 Q168.7,470.8 282.3,471.3 M283.3,470.4 Q283.1,513.5 282.8,556.6 M283.2,469.9 Q284.0,513.5 283.1,557.1 M283.9,555.6 Q170.5,557.6 57.1,554.9 M282.9,556.4 Q170.1,557.5 57.4,556.4 M57.9,557.2 Q59.4,513.5 58.9,469.7 M59.0,557.0 Q59.4,514.0 57.9,471.1" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <text x="170.4" y="514.1" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">Audit JSONL</text>
@@ -54,7 +52,6 @@
 <text x="1229.6" y="502.8" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">Acceptance report</text>
 <text x="1229.6" y="527.4" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">decision NO-GO</text>
 <path d="M39.9,625.2 Q701.2,624.4 1362.4,625.4 M39.6,626.7 Q700.4,625.7 1361.3,625.0 M1359.3,624.2 Q1360.4,689.0 1360.9,753.8 M1360.7,625.1 Q1361.2,689.4 1359.0,753.8 M1364.2,752.0 Q701.4,748.6 38.6,750.6 M1363.9,750.6 Q701.7,752.0 39.4,750.7 M40.9,751.4 Q40.1,686.7 41.0,621.9 M39.9,752.1 Q39.7,687.4 41.0,622.7" fill="none" stroke="#868e96" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 7" opacity="0.9"/>
-<text x="54.0" y="646.0" font-size="17" text-anchor="start" dominant-baseline="central" fill="#868e96" font-weight="600">GPU serving (checked in, not started)</text>
 <polygon points="164.7,666.0 496.7,664.7 496.2,734.1 166.3,734.2" fill="#ffffff"/>
 <path d="M162.2,665.7 Q329.6,663.6 496.9,665.1 M163.1,665.4 Q329.2,665.5 495.4,665.0 M495.8,665.8 Q495.9,700.9 494.5,736.1 M495.0,665.2 Q495.1,700.8 494.9,736.5 M498.0,733.9 Q330.3,731.0 162.7,732.3 M497.0,733.3 Q329.5,735.3 162.0,733.6 M164.2,735.0 Q164.5,699.8 165.2,664.6 M166.1,734.1 Q165.5,699.9 164.4,665.7" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5" opacity="1.0"/>
 <text x="330.0" y="688.2" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">Triton model repo</text>
@@ -67,12 +64,12 @@
 <path d="M903.3,665.3 Q1070.4,666.5 1237.5,666.1 M904.3,665.1 Q1071.5,665.4 1238.8,665.7 M1235.0,666.4 Q1234.1,700.3 1234.1,734.2 M1236.0,664.8 Q1234.3,700.0 1234.2,735.2 M1237.9,732.9 Q1071.8,731.2 905.7,733.4 M1236.2,733.7 Q1070.2,731.3 904.2,732.9 M904.4,736.2 Q904.1,700.6 905.0,665.0 M904.4,736.9 Q905.3,700.6 905.9,664.3" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5" opacity="1.0"/>
 <text x="1070.0" y="688.2" font-size="16" text-anchor="middle" dominant-baseline="central" fill="#1e1e1e" font-weight="600">Kubernetes + Helm</text>
 <text x="1070.0" y="712.8" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#3c4043" font-weight="400">manifests only</text>
-<path d="M1067.0,213.5 Q948.5,250.2 830.3,287.6 M1066.7,214.3 Q948.1,250.9 829.6,288.0" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
-<path d="M839.2,279.4 Q834.6,283.8 829.8,288.1 M839.4,279.2 Q834.5,283.8 829.6,288.4" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
-<path d="M842.6,289.7 Q836.2,288.8 829.8,287.8 M842.6,289.7 Q836.2,289.0 829.8,288.1" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
-<path d="M584.3,368.7 Q437.2,420.6 290.1,472.7 M583.6,369.2 Q437.0,422.3 289.6,472.9" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
-<path d="M299.3,463.5 Q294.7,468.1 290.0,472.6 M299.4,463.1 Q294.8,467.9 290.2,472.7" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
-<path d="M303.0,474.2 Q296.2,473.1 289.4,472.2 M302.4,474.1 Q296.0,473.4 289.6,472.6" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M1069.3,213.5 Q949.7,250.2 830.3,287.6 M1069.1,214.3 Q949.2,250.9 829.6,288.0" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M839.3,279.4 Q834.6,283.8 829.8,288.1 M839.4,279.2 Q834.5,283.8 829.6,288.4" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M842.6,289.8 Q836.2,288.8 829.8,287.8 M842.6,289.7 Q836.2,289.0 829.8,288.1" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M584.3,368.7 Q424.7,417.1 265.1,465.6 M583.6,369.2 Q424.5,418.8 264.6,465.8" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M274.7,456.9 Q269.9,461.2 265.0,465.5 M274.8,456.4 Q270.0,461.1 265.2,465.6" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M277.9,467.7 Q271.2,466.4 264.4,465.1 M277.3,467.6 Q271.0,466.6 264.6,465.5" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <path d="M642.1,369.8 Q573.3,417.3 504.6,464.9 M641.8,368.6 Q572.6,415.8 504.6,464.8" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <path d="M511.5,454.2 Q508.1,459.9 504.7,465.5 M511.4,454.0 Q508.1,459.8 504.9,465.6" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <path d="M517.9,463.5 Q511.3,464.6 504.7,465.7 M517.7,463.4 Q511.3,464.5 504.8,465.7" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
@@ -82,10 +79,13 @@
 <path d="M758.0,368.8 Q827.1,416.3 895.2,465.2 M758.5,368.9 Q826.3,417.1 894.5,464.7" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <path d="M882.5,463.4 Q888.7,464.2 894.9,465.0 M882.3,463.2 Q888.6,464.3 894.9,465.4" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <path d="M889.0,454.1 Q892.0,459.8 894.8,465.6 M888.7,453.8 Q891.7,459.3 894.8,464.9" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
-<path d="M815.2,369.3 Q963.3,419.6 1110.8,471.8 M816.0,369.2 Q963.6,419.9 1110.4,472.7" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
-<path d="M1097.1,473.6 Q1103.5,473.2 1109.8,472.7 M1097.5,473.3 Q1104.0,472.9 1110.5,472.5" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
-<path d="M1101.2,463.1 Q1105.6,467.5 1110.0,472.0 M1100.6,463.0 Q1105.5,467.8 1110.4,472.5" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M815.2,369.3 Q975.8,416.0 1135.8,464.8 M816.0,369.2 Q976.0,416.3 1135.4,465.7" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M1122.2,467.1 Q1128.5,466.4 1134.8,465.6 M1122.6,466.9 Q1129.0,466.1 1135.5,465.5" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
+<path d="M1125.8,456.4 Q1130.4,460.6 1135.0,464.9 M1125.2,456.3 Q1130.3,460.9 1135.4,465.4" fill="none" stroke="#1e1e1e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" opacity="1.0"/>
 <text x="40.0" y="781.1" font-size="14" text-anchor="start" dominant-baseline="central" fill="#5f6368" font-weight="400">GPU latency, throughput, utilization and TensorRT or ONNX parity are not measured yet; they need a GPU host.</text>
 <text x="36.0" y="36.0" font-size="26" text-anchor="start" dominant-baseline="central" fill="#1e1e1e" font-weight="700">Healthcare AI factory: the executable imaging slice</text>
 <text x="36.0" y="66.0" font-size="14.5" text-anchor="start" dominant-baseline="central" fill="#5f6368" font-weight="400">Pixel data is a 64×64 synthetic sphere. Study ids start with SYN-. patient_records: 0. The detector is a fixture, not a diagnostic model.</text>
+<text x="54.0" y="120.0" font-size="17" text-anchor="start" dominant-baseline="central" fill="#2f9e44" font-weight="600" stroke="#fffdf8" stroke-width="6" stroke-linejoin="round" paint-order="stroke">Imaging path (runs on CPU here)</text>
+<text x="54.0" y="452.2" font-size="17" text-anchor="start" dominant-baseline="central" fill="#1c6dd0" font-weight="600" stroke="#fffdf8" stroke-width="6" stroke-linejoin="round" paint-order="stroke">Around the API</text>
+<text x="54.0" y="646.0" font-size="17" text-anchor="start" dominant-baseline="central" fill="#868e96" font-weight="600" stroke="#fffdf8" stroke-width="6" stroke-linejoin="round" paint-order="stroke">GPU serving (checked in, not started)</text>
 </svg>

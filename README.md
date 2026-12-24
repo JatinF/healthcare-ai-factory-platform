@@ -100,7 +100,9 @@ Unknown tokens return 401. The tenant comes from the token. Over quota returns 4
 | Reliability | [`docs/slos.md`](docs/slos.md), [`deploy/prometheus/rules.yaml`](deploy/prometheus/rules.yaml), [`docs/runbooks`](docs/runbooks) |
 | Production delivery | [`.github/workflows/check.yml`](.github/workflows/check.yml) and the acceptance report |
 
-The picture of the path is [`docs/architecture.md`](docs/architecture.md).
+![Healthcare AI factory: synthetic DICOM through de-identification and preprocessing to an authenticated API, with GPU serving checked in but not started.](docs/diagrams/sketch-architecture.svg)
+
+The written version is [`docs/architecture.md`](docs/architecture.md).
 
 ## Cluster apply
 
