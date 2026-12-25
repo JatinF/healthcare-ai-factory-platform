@@ -6,9 +6,9 @@ from pydicom import dcmread
 
 from hafactory.deid import DeidError, assert_deidentified, deid_problems
 from hafactory.dicom_synth import write_synthetic_slice
+from hafactory.phantom import phantom_uint8
 from hafactory.pipeline import run_slice
 from hafactory.preprocess import preprocess
-from hafactory.phantom import phantom_uint8
 
 
 class PipelineTests(unittest.TestCase):

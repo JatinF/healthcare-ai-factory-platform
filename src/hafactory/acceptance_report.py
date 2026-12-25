@@ -50,12 +50,13 @@ def software_checks() -> bool:
     """Execute the local slice. Returns false when a gate inside this process fails."""
     import tempfile
 
+    from pydicom import dcmread
+
     from hafactory.deid import DeidError, assert_deidentified
     from hafactory.dicom_synth import write_synthetic_slice
     from hafactory.economics import cost_per_inference
     from hafactory.pipeline import run_slice
     from hafactory.rag import assert_grounded, grounded_answer, load_notes
-    from pydicom import dcmread
 
     with tempfile.TemporaryDirectory() as tmp:
         clean = write_synthetic_slice(Path(tmp) / "clean.dcm")

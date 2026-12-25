@@ -1,11 +1,11 @@
+import tempfile
 import unittest
+from pathlib import Path
 
 from fastapi.testclient import TestClient
 
-from hafactory.rag import GroundednessError, assert_grounded, grounded_answer, load_notes
 from hafactory.api import create_app
-import tempfile
-from pathlib import Path
+from hafactory.rag import GroundednessError, assert_grounded, grounded_answer, load_notes
 
 
 class RagTests(unittest.TestCase):

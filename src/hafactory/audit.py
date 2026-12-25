@@ -7,7 +7,7 @@ whether the gate allowed it. It does not record pixel data or note text.
 from __future__ import annotations
 
 import json
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from pathlib import Path
 
 
@@ -18,7 +18,7 @@ class AuditLog:
 
     def write(self, **event: object) -> dict:
         record = {
-            "ts": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+            "ts": datetime.now(UTC).strftime("%Y-%m-%dT%H:%M:%SZ"),
             **event,
         }
         with self.path.open("a", encoding="utf-8", newline="\n") as handle:
